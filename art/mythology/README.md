@@ -4,7 +4,6 @@ Raw, ultra-detailed ASCII of real statues, reliefs and figurines of the Greek go
 Roman counterparts), each one in two 4K versions: **desktop** 3840×2160 and **mobile** 2160×3840,
 on pure black. The text of every wall is in `art/mythology/<goddess>/`.
 
-Made with `scripts/raw.py` (one photo) and `scripts/mythology.py` (the whole collection).
 
 **License:** each wall is a derivative of the photo listed next to it and keeps that photo's license
 (CC BY-SA photos give CC BY-SA walls); credit the photographer as shown when you share one.

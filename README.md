@@ -43,7 +43,7 @@ piece is and the photo credits: [art/mythology/README.md](art/mythology/README.m
 
 ## Use
 
-Browse it straight from **Settings → Theme → Wallpaper** on Arch Aero OS (add this repository as a collection),
+Browse it straight from **Settings → Theme → Wallpaper** on Aero (add this repository as a collection),
 or grab any file from `walls/`.
 
 ## Sources
